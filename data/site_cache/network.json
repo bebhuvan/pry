@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:32:21Z",
+  "updated_at": "2026-12-19T23:39:01Z",
   "classes": {
     "EC": {
       "code": "EC",
@@ -295,9 +295,9 @@
       "status": "INFLECTING",
       "knot_count": 7,
       "corroborating_count": 1,
-      "stream_count": 4,
+      "stream_count": 5,
       "tripwire_alert": true,
-      "weight": 12
+      "weight": 13
     },
     {
       "slug": "ai-security-evals-and-cyber-offense",
@@ -355,9 +355,9 @@
       "status": "INFLECTING",
       "knot_count": 12,
       "corroborating_count": 0,
-      "stream_count": 40,
+      "stream_count": 41,
       "tripwire_alert": true,
-      "weight": 52
+      "weight": 53
     },
     {
       "slug": "trillion-dollar-ai-productivity-gap",
@@ -435,9 +435,9 @@
       "status": "INFLECTING",
       "knot_count": 5,
       "corroborating_count": 0,
-      "stream_count": 7,
+      "stream_count": 6,
       "tripwire_alert": true,
-      "weight": 12
+      "weight": 11
     },
     {
       "slug": "emissions-plateau-vs-warming-acceleration",
@@ -495,9 +495,9 @@
       "status": "INFLECTING",
       "knot_count": 6,
       "corroborating_count": 1,
-      "stream_count": 13,
+      "stream_count": 15,
       "tripwire_alert": true,
-      "weight": 20
+      "weight": 22
     },
     {
       "slug": "tariff-rerouting-vs-real-relocation",
@@ -515,9 +515,9 @@
       "status": "INFLECTING",
       "knot_count": 3,
       "corroborating_count": 0,
-      "stream_count": 8,
+      "stream_count": 9,
       "tripwire_alert": false,
-      "weight": 11
+      "weight": 12
     },
     {
       "slug": "credit-cycles-and-frontier-innovation",
@@ -575,9 +575,9 @@
       "status": "OPEN",
       "knot_count": 1,
       "corroborating_count": 1,
-      "stream_count": 4,
+      "stream_count": 3,
       "tripwire_alert": false,
-      "weight": 6
+      "weight": 5
     },
     {
       "slug": "india-household-savings-and-market-depth",
@@ -595,9 +595,9 @@
       "status": "INFLECTING",
       "knot_count": 3,
       "corroborating_count": 0,
-      "stream_count": 7,
+      "stream_count": 5,
       "tripwire_alert": false,
-      "weight": 10
+      "weight": 8
     },
     {
       "slug": "india-structural-growth-and-jobs",
@@ -635,9 +635,9 @@
       "status": "OPEN",
       "knot_count": 1,
       "corroborating_count": 0,
-      "stream_count": 6,
+      "stream_count": 9,
       "tripwire_alert": false,
-      "weight": 7
+      "weight": 10
     },
     {
       "slug": "international-courts-treaties-and-state-conduct",
@@ -695,9 +695,9 @@
       "status": "INFLECTING",
       "knot_count": 5,
       "corroborating_count": 2,
-      "stream_count": 6,
+      "stream_count": 7,
       "tripwire_alert": false,
-      "weight": 13
+      "weight": 14
     },
     {
       "slug": "disease-eradication-and-antimicrobial-economics",
@@ -2620,45 +2620,26 @@
   ],
   "story_bridges": [
     {
-      "accession_id": "EC\u00b7024\u00b7S121",
-      "kind": "stream",
-      "domain_code": "EC",
-      "domain_name": "Macro & Markets",
-      "secondary_domains": [
-        "GP"
-      ],
-      "region_lens": "global",
-      "primary_class": "EC",
-      "secondary_classes": [
-        "GP"
-      ],
-      "themes": [],
-      "headline": "US soldier convicted of wire fraud after earning over $400,000 from Polymarket bets on Maduro's ouster",
-      "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-      "source_name": "Financial Times",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "",
-      "secondary_thread_slug": ""
-    },
-    {
-      "accession_id": "SC\u00b7024\u00b7S146",
+      "accession_id": "SC\u00b7024\u00b7S151",
       "kind": "stream",
       "domain_code": "SC",
       "domain_name": "Science & Biology",
       "secondary_domains": [
-        "HI"
+        "EC"
       ],
       "region_lens": "global",
       "primary_class": "SC",
       "secondary_classes": [
-        "HI"
+        "EC"
       ],
-      "themes": [],
-      "headline": "DNA from a woman buried in France 23,000 years ago reveals Siberian ancestry and long-distance Ice Age contacts",
-      "url": "https://nautil.us/a-woman-buried-in-france-23000-years-ago-carried-siberian-dna-1287749/",
-      "source_name": "Nautilus",
-      "provenance_glyph": "\u25cb",
-      "thread_slug": "",
+      "themes": [
+        "india-in-the-world"
+      ],
+      "headline": "Genomes reveal unique history of Norway's ancient brewing yeast, Kveik, used in Western Norway for generations",
+      "url": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
+      "source_name": "Phys.org",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "rbi-impossible-trinity",
       "secondary_thread_slug": ""
     },
     {
@@ -2683,68 +2664,97 @@
       "secondary_thread_slug": ""
     },
     {
-      "accession_id": "EC\u00b7024\u00b7S111",
+      "accession_id": "SO\u00b7024\u00b7S158",
       "kind": "stream",
-      "domain_code": "EC",
-      "domain_name": "Macro & Markets",
+      "domain_code": "SO",
+      "domain_name": "Society & Demography",
       "secondary_domains": [],
       "region_lens": "india",
-      "primary_class": "EC",
+      "primary_class": "SO",
       "secondary_classes": [],
       "themes": [
         "india-in-the-world",
         "ai-and-power"
       ],
-      "headline": "Global funds shift 2027 allocations toward Japanese stocks, favoring them over Asian peers as returns broaden beyond AI",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai",
-      "source_name": "Bloomberg Technology",
+      "headline": "NCPCR draft guidelines require child-safety protections by default for under-18 users and ban autoplay, algorithmic feeds, and personalised ads for 13-15-year-olds",
+      "url": "https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/",
+      "source_name": "MediaNama (India Tech & Digital Policy)",
       "provenance_glyph": "\u25c6",
       "thread_slug": "",
       "secondary_thread_slug": ""
     },
     {
-      "accession_id": "HI\u00b7024\u00b7S35",
+      "accession_id": "GP\u00b7024\u00b7S102",
       "kind": "stream",
-      "domain_code": "HI",
-      "domain_name": "History, Law & Institutions",
+      "domain_code": "GP",
+      "domain_name": "Geopolitics & Statecraft",
       "secondary_domains": [
-        "GP"
+        "HI",
+        "SO"
       ],
-      "region_lens": "us-eu",
-      "primary_class": "HI",
+      "region_lens": "india",
+      "primary_class": "GP",
       "secondary_classes": [
-        "GP"
+        "HI",
+        "SO"
       ],
-      "themes": [],
-      "headline": "UK PM Andy Burnham plans to abolish the House of Lords and replace it with an elected 400-member Senate",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
-      "source_name": "France 24 English",
+      "themes": [
+        "india-in-the-world"
+      ],
+      "headline": "The US imposed Iran-related sanctions on two Indian companies and three of their officials",
+      "url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
+      "source_name": "The Hindu National",
       "provenance_glyph": "\u25c6",
       "thread_slug": "",
       "secondary_thread_slug": ""
     },
     {
-      "accession_id": "HI\u00b7024\u00b7S124",
+      "accession_id": "GP\u00b7024\u00b7S91",
       "kind": "stream",
-      "domain_code": "HI",
-      "domain_name": "History, Law & Institutions",
+      "domain_code": "GP",
+      "domain_name": "Geopolitics & Statecraft",
       "secondary_domains": [
-        "SO",
-        "GP"
+        "HI",
+        "AI"
       ],
       "region_lens": "global",
-      "primary_class": "HI",
+      "primary_class": "GP",
       "secondary_classes": [
-        "SO",
-        "GP"
+        "HI",
+        "AI"
       ],
-      "themes": [],
-      "headline": "Luigi Mangione sentenced to more than 35 years in prison for stalking and killing UnitedHealthcare CEO Brian Thompson",
-      "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
-      "source_name": "STAT (Biotech, Pharma & Medicine)",
+      "themes": [
+        "ai-and-power"
+      ],
+      "headline": "FTC and DOJ mandate antitrust review and pre-merger notification for reverse acquihires involving talent and technology acquisitions",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source_name": "The Verge",
       "provenance_glyph": "\u25c6",
       "thread_slug": "",
       "secondary_thread_slug": ""
+    },
+    {
+      "accession_id": "AI\u00b7024\u00b7S57",
+      "kind": "stream",
+      "domain_code": "AI",
+      "domain_name": "AI & Computing",
+      "secondary_domains": [
+        "SC"
+      ],
+      "region_lens": "global",
+      "primary_class": "AI",
+      "secondary_classes": [
+        "SC"
+      ],
+      "themes": [
+        "ai-and-power"
+      ],
+      "headline": "Anthropic releases open catalog of hundreds of Claude-generated biology discoveries and offers up to $100 million for scientist validation",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source_name": "Ars Technica",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "ai-formal-math-and-scientific-discovery",
+      "secondary_thread_slug": "ai-agents-and-labor-sorting"
     },
     {
       "accession_id": "AI\u00b7024\u00b7S32",
@@ -2767,26 +2777,6 @@
       "source_name": "Lawfare (National Security & Tech Law)",
       "provenance_glyph": "\u25c6",
       "thread_slug": "export-controls-vs-open-weight-diffusion",
-      "secondary_thread_slug": ""
-    },
-    {
-      "accession_id": "AI\u00b7024\u00b7S22",
-      "kind": "stream",
-      "domain_code": "AI",
-      "domain_name": "AI & Computing",
-      "secondary_domains": [],
-      "region_lens": "global",
-      "primary_class": "AI",
-      "secondary_classes": [],
-      "themes": [
-        "ai-and-power",
-        "india-in-the-world"
-      ],
-      "headline": "Microsoft accelerates post-quantum cryptography migration deadline to end of 2027 citing AI-accelerated encryption threats",
-      "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
-      "source_name": "CyberScoop",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "ai-security-evals-and-cyber-offense",
       "secondary_thread_slug": ""
     },
     {
@@ -2814,7 +2804,7 @@
       "secondary_thread_slug": ""
     },
     {
-      "accession_id": "EN\u00b7024\u00b7S117",
+      "accession_id": "EN\u00b7024\u00b7S164",
       "kind": "stream",
       "domain_code": "EN",
       "domain_name": "Energy, Grid & Minerals",
@@ -2827,11 +2817,11 @@
         "GP"
       ],
       "themes": [],
-      "headline": "European Union ban on Russian LNG imports takes effect January 1, cutting off Europe's second-largest gas supplier mid-winter",
+      "headline": "European Union ban on all Russian LNG imports, including long-term contracts, takes effect January 1 amid low gas reserves and winter demand",
       "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
       "source_name": "gCaptain (Maritime & Chokepoints)",
       "provenance_glyph": "\u25c6",
-      "thread_slug": "energy-sanctions-and-import-bills",
+      "thread_slug": "",
       "secondary_thread_slug": ""
     },
     {
@@ -2858,6 +2848,27 @@
       "source_name": "ThePrint Economy",
       "provenance_glyph": "\u25c6",
       "thread_slug": "",
+      "secondary_thread_slug": ""
+    },
+    {
+      "accession_id": "EC\u00b7024\u00b7S38",
+      "kind": "stream",
+      "domain_code": "EC",
+      "domain_name": "Macro & Markets",
+      "secondary_domains": [
+        "GP"
+      ],
+      "region_lens": "global",
+      "primary_class": "EC",
+      "secondary_classes": [
+        "GP"
+      ],
+      "themes": [],
+      "headline": "Iran's economy contracted more than 10% in the six months to September",
+      "url": "https://www.semafor.com/article/12/18/2026/irans-economy-shrinks-sharply-as-war-impact-hits",
+      "source_name": "Semafor",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "energy-sanctions-and-import-bills",
       "secondary_thread_slug": ""
     }
   ],
