@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:07:36Z",
+  "updated_at": "2026-12-20T08:27:20Z",
   "classes": {
     "EC": {
       "code": "EC",
@@ -355,9 +355,9 @@
       "status": "INFLECTING",
       "knot_count": 12,
       "corroborating_count": 0,
-      "stream_count": 39,
+      "stream_count": 37,
       "tripwire_alert": true,
-      "weight": 51
+      "weight": 49
     },
     {
       "slug": "trillion-dollar-ai-productivity-gap",
@@ -575,9 +575,9 @@
       "status": "OPEN",
       "knot_count": 1,
       "corroborating_count": 1,
-      "stream_count": 2,
+      "stream_count": 3,
       "tripwire_alert": false,
-      "weight": 4
+      "weight": 5
     },
     {
       "slug": "india-household-savings-and-market-depth",
@@ -595,9 +595,9 @@
       "status": "INFLECTING",
       "knot_count": 3,
       "corroborating_count": 0,
-      "stream_count": 5,
+      "stream_count": 2,
       "tripwire_alert": false,
-      "weight": 8
+      "weight": 5
     },
     {
       "slug": "india-structural-growth-and-jobs",
@@ -635,9 +635,9 @@
       "status": "OPEN",
       "knot_count": 1,
       "corroborating_count": 0,
-      "stream_count": 8,
+      "stream_count": 6,
       "tripwire_alert": false,
-      "weight": 9
+      "weight": 7
     },
     {
       "slug": "international-courts-treaties-and-state-conduct",
@@ -2620,6 +2620,29 @@
   ],
   "story_bridges": [
     {
+      "accession_id": "SC\u00b7024\u00b7S151",
+      "kind": "stream",
+      "domain_code": "SC",
+      "domain_name": "Science & Biology",
+      "secondary_domains": [
+        "EC"
+      ],
+      "region_lens": "global",
+      "primary_class": "SC",
+      "secondary_classes": [
+        "EC"
+      ],
+      "themes": [
+        "india-in-the-world"
+      ],
+      "headline": "RBI Governor urges firm action on inflation as MPC minutes show 5-1 vote for 50-bps rate hike",
+      "url": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
+      "source_name": "Phys.org",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "rbi-impossible-trinity",
+      "secondary_thread_slug": ""
+    },
+    {
       "accession_id": "EC\u00b7024\u00b7S184",
       "kind": "stream",
       "domain_code": "EC",
@@ -2728,6 +2751,27 @@
       "secondary_thread_slug": ""
     },
     {
+      "accession_id": "SC\u00b7024\u00b7S199",
+      "kind": "stream",
+      "domain_code": "SC",
+      "domain_name": "Science & Biology",
+      "secondary_domains": [
+        "SO"
+      ],
+      "region_lens": "global",
+      "primary_class": "SC",
+      "secondary_classes": [
+        "SO"
+      ],
+      "themes": [],
+      "headline": "Extracellular fluid viscosity boosts cell metabolism and migration through LAT1/mTORC1 pathway",
+      "url": "https://www.nature.com/articles/s41467-026-80752-w",
+      "source_name": "Nature Communications (OA)",
+      "provenance_glyph": "\u25b2",
+      "thread_slug": "",
+      "secondary_thread_slug": ""
+    },
+    {
       "accession_id": "HI\u00b7024\u00b7S35",
       "kind": "stream",
       "domain_code": "HI",
@@ -2744,26 +2788,6 @@
       "headline": "UK PM Andy Burnham plans to abolish the House of Lords and replace it with an elected Senate within ten years",
       "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
       "source_name": "France 24 English",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "",
-      "secondary_thread_slug": ""
-    },
-    {
-      "accession_id": "GP\u00b7024\u00b7S197",
-      "kind": "stream",
-      "domain_code": "GP",
-      "domain_name": "Geopolitics & Statecraft",
-      "secondary_domains": [],
-      "region_lens": "india",
-      "primary_class": "GP",
-      "secondary_classes": [],
-      "themes": [
-        "ai-and-power",
-        "india-in-the-world"
-      ],
-      "headline": "In September 2026, the US Department of Homeland Security (DHS) proposed a US$103,265 fee for H-1B visa petitions",
-      "url": "https://eastasiaforum.org/2026/12/19/india-could-turn-us-visa-restrictions-into-a-tech-advantage/",
-      "source_name": "East Asia Forum (ANU)",
       "provenance_glyph": "\u25c6",
       "thread_slug": "",
       "secondary_thread_slug": ""
@@ -2857,74 +2881,6 @@
       "source_name": "CyberScoop",
       "provenance_glyph": "\u25c6",
       "thread_slug": "ai-security-evals-and-cyber-offense",
-      "secondary_thread_slug": ""
-    },
-    {
-      "accession_id": "AI\u00b7024\u00b7S190",
-      "kind": "stream",
-      "domain_code": "AI",
-      "domain_name": "AI & Computing",
-      "secondary_domains": [
-        "SC"
-      ],
-      "region_lens": "global",
-      "primary_class": "AI",
-      "secondary_classes": [
-        "SC"
-      ],
-      "themes": [
-        "ai-and-power"
-      ],
-      "headline": "Anthropic releases hundreds of AI-generated biology conjectures and offers up to $100 million for scientists to test them",
-      "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
-      "source_name": "STAT (Biotech, Pharma & Medicine)",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "ai-formal-math-and-scientific-discovery",
-      "secondary_thread_slug": "ai-security-evals-and-cyber-offense"
-    },
-    {
-      "accession_id": "AI\u00b7024\u00b7S10",
-      "kind": "stream",
-      "domain_code": "AI",
-      "domain_name": "AI & Computing",
-      "secondary_domains": [
-        "SC"
-      ],
-      "region_lens": "global",
-      "primary_class": "AI",
-      "secondary_classes": [
-        "SC"
-      ],
-      "themes": [
-        "ai-and-power",
-        "science-and-biotech"
-      ],
-      "headline": "Anthropic's Claude AI proposes proof of Valiant's 47-year-old unsolved mathematics conjecture in a 70-page paper",
-      "url": "https://phys.org/news/2026-12-ai-proof-valiant-year-conjecture.html",
-      "source_name": "Phys.org",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "ai-formal-math-and-scientific-discovery",
-      "secondary_thread_slug": ""
-    },
-    {
-      "accession_id": "EN\u00b7024\u00b7S164",
-      "kind": "stream",
-      "domain_code": "EN",
-      "domain_name": "Energy, Grid & Minerals",
-      "secondary_domains": [
-        "GP"
-      ],
-      "region_lens": "us-eu",
-      "primary_class": "EN",
-      "secondary_classes": [
-        "GP"
-      ],
-      "themes": [],
-      "headline": "European Union ban on all Russian LNG imports takes effect January 1, cutting off its second-largest supplier",
-      "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
-      "source_name": "gCaptain (Maritime & Chokepoints)",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "",
       "secondary_thread_slug": ""
     }
   ],
