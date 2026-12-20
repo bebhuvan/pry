@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:39:01Z",
+  "updated_at": "2026-12-20T03:56:07Z",
   "classes": {
     "EC": {
       "code": "EC",
@@ -295,9 +295,9 @@
       "status": "INFLECTING",
       "knot_count": 7,
       "corroborating_count": 1,
-      "stream_count": 5,
+      "stream_count": 4,
       "tripwire_alert": true,
-      "weight": 13
+      "weight": 12
     },
     {
       "slug": "ai-security-evals-and-cyber-offense",
@@ -315,9 +315,9 @@
       "status": "INFLECTING",
       "knot_count": 16,
       "corroborating_count": 2,
-      "stream_count": 22,
+      "stream_count": 21,
       "tripwire_alert": true,
-      "weight": 40
+      "weight": 39
     },
     {
       "slug": "economics-of-foundation-models",
@@ -355,9 +355,9 @@
       "status": "INFLECTING",
       "knot_count": 12,
       "corroborating_count": 0,
-      "stream_count": 41,
+      "stream_count": 39,
       "tripwire_alert": true,
-      "weight": 53
+      "weight": 51
     },
     {
       "slug": "trillion-dollar-ai-productivity-gap",
@@ -495,9 +495,9 @@
       "status": "INFLECTING",
       "knot_count": 6,
       "corroborating_count": 1,
-      "stream_count": 15,
+      "stream_count": 14,
       "tripwire_alert": true,
-      "weight": 22
+      "weight": 21
     },
     {
       "slug": "tariff-rerouting-vs-real-relocation",
@@ -515,9 +515,9 @@
       "status": "INFLECTING",
       "knot_count": 3,
       "corroborating_count": 0,
-      "stream_count": 9,
+      "stream_count": 8,
       "tripwire_alert": false,
-      "weight": 12
+      "weight": 11
     },
     {
       "slug": "credit-cycles-and-frontier-innovation",
@@ -575,9 +575,9 @@
       "status": "OPEN",
       "knot_count": 1,
       "corroborating_count": 1,
-      "stream_count": 3,
+      "stream_count": 2,
       "tripwire_alert": false,
-      "weight": 5
+      "weight": 4
     },
     {
       "slug": "india-household-savings-and-market-depth",
@@ -695,9 +695,9 @@
       "status": "INFLECTING",
       "knot_count": 5,
       "corroborating_count": 2,
-      "stream_count": 7,
+      "stream_count": 6,
       "tripwire_alert": false,
-      "weight": 14
+      "weight": 13
     },
     {
       "slug": "disease-eradication-and-antimicrobial-economics",
@@ -2620,7 +2620,7 @@
   ],
   "story_bridges": [
     {
-      "accession_id": "SC\u00b7024\u00b7S151",
+      "accession_id": "SC\u00b7024\u00b7S185",
       "kind": "stream",
       "domain_code": "SC",
       "domain_name": "Science & Biology",
@@ -2635,11 +2635,53 @@
       "themes": [
         "india-in-the-world"
       ],
-      "headline": "Genomes reveal unique history of Norway's ancient brewing yeast, Kveik, used in Western Norway for generations",
-      "url": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
+      "headline": "LIGO-Virgo-KAGRA confirms 100 new gravitational wave signals, raising total detections to 490",
+      "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
       "source_name": "Phys.org",
       "provenance_glyph": "\u25c6",
       "thread_slug": "rbi-impossible-trinity",
+      "secondary_thread_slug": ""
+    },
+    {
+      "accession_id": "EC\u00b7024\u00b7S184",
+      "kind": "stream",
+      "domain_code": "EC",
+      "domain_name": "Macro & Markets",
+      "secondary_domains": [
+        "GP"
+      ],
+      "region_lens": "global",
+      "primary_class": "EC",
+      "secondary_classes": [
+        "GP"
+      ],
+      "themes": [],
+      "headline": "US Special Forces soldier convicted of wire fraud after betting over $30,000 on Maduro capture via Polymarket",
+      "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+      "source_name": "Financial Times",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "",
+      "secondary_thread_slug": ""
+    },
+    {
+      "accession_id": "SC\u00b7024\u00b7S146",
+      "kind": "stream",
+      "domain_code": "SC",
+      "domain_name": "Science & Biology",
+      "secondary_domains": [
+        "HI"
+      ],
+      "region_lens": "global",
+      "primary_class": "SC",
+      "secondary_classes": [
+        "HI"
+      ],
+      "themes": [],
+      "headline": "DNA from a woman buried in France 23,000 years ago reveals Siberian ancestry and long-distance ice-age contacts",
+      "url": "https://nautil.us/a-woman-buried-in-france-23000-years-ago-carried-siberian-dna-1287749/",
+      "source_name": "Nautilus",
+      "provenance_glyph": "\u25cb",
+      "thread_slug": "",
       "secondary_thread_slug": ""
     },
     {
@@ -2659,26 +2701,6 @@
       "headline": "Senate Foreign Relations Committee chair Chris Coons plans probe into how Trump took the US to war with Iran",
       "url": "https://www.al-monitor.com/originals/2026/12/exclusive-us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says",
       "source_name": "Al-Monitor (Middle East)",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "",
-      "secondary_thread_slug": ""
-    },
-    {
-      "accession_id": "SO\u00b7024\u00b7S158",
-      "kind": "stream",
-      "domain_code": "SO",
-      "domain_name": "Society & Demography",
-      "secondary_domains": [],
-      "region_lens": "india",
-      "primary_class": "SO",
-      "secondary_classes": [],
-      "themes": [
-        "india-in-the-world",
-        "ai-and-power"
-      ],
-      "headline": "NCPCR draft guidelines require child-safety protections by default for under-18 users and ban autoplay, algorithmic feeds, and personalised ads for 13-15-year-olds",
-      "url": "https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/",
-      "source_name": "MediaNama (India Tech & Digital Policy)",
       "provenance_glyph": "\u25c6",
       "thread_slug": "",
       "secondary_thread_slug": ""
@@ -2709,32 +2731,74 @@
       "secondary_thread_slug": ""
     },
     {
-      "accession_id": "GP\u00b7024\u00b7S91",
+      "accession_id": "GP\u00b7024\u00b7S178",
       "kind": "stream",
       "domain_code": "GP",
       "domain_name": "Geopolitics & Statecraft",
       "secondary_domains": [
-        "HI",
-        "AI"
+        "SO"
       ],
-      "region_lens": "global",
+      "region_lens": "india",
       "primary_class": "GP",
       "secondary_classes": [
-        "HI",
-        "AI"
+        "SO"
       ],
       "themes": [
-        "ai-and-power"
+        "india-in-the-world"
       ],
-      "headline": "FTC and DOJ mandate antitrust review and pre-merger notification for reverse acquihires involving talent and technology acquisitions",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "source_name": "The Verge",
+      "headline": "Indian Air Force set to accept LCA Tejas Mk1A jets with concessions as HAL holds 25 airframes ready",
+      "url": "https://www.thehindu.com/news/national/indian-air-force-set-to-accept-lca-tejas-mk1a-jets-with-concessions-hal-has-25-airframes-ready/article71832590.ece",
+      "source_name": "The Hindu National",
       "provenance_glyph": "\u25c6",
       "thread_slug": "",
       "secondary_thread_slug": ""
     },
     {
-      "accession_id": "AI\u00b7024\u00b7S57",
+      "accession_id": "HI\u00b7024\u00b7S35",
+      "kind": "stream",
+      "domain_code": "HI",
+      "domain_name": "History, Law & Institutions",
+      "secondary_domains": [
+        "GP"
+      ],
+      "region_lens": "us-eu",
+      "primary_class": "HI",
+      "secondary_classes": [
+        "GP"
+      ],
+      "themes": [],
+      "headline": "UK PM Andy Burnham plans to abolish the House of Lords and replace it with an elected Senate within ten years",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
+      "source_name": "France 24 English",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "",
+      "secondary_thread_slug": ""
+    },
+    {
+      "accession_id": "HI\u00b7024\u00b7S124",
+      "kind": "stream",
+      "domain_code": "HI",
+      "domain_name": "History, Law & Institutions",
+      "secondary_domains": [
+        "SO",
+        "GP"
+      ],
+      "region_lens": "global",
+      "primary_class": "HI",
+      "secondary_classes": [
+        "SO",
+        "GP"
+      ],
+      "themes": [],
+      "headline": "Luigi Mangione receives more than 35 years in prison for stalking and killing UnitedHealthcare CEO Brian Thompson",
+      "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+      "source_name": "STAT (Biotech, Pharma & Medicine)",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "",
+      "secondary_thread_slug": ""
+    },
+    {
+      "accession_id": "AI\u00b7024\u00b7S181",
       "kind": "stream",
       "domain_code": "AI",
       "domain_name": "AI & Computing",
@@ -2747,14 +2811,15 @@
         "SC"
       ],
       "themes": [
-        "ai-and-power"
+        "ai-and-power",
+        "science-and-biotech"
       ],
-      "headline": "Anthropic releases open catalog of hundreds of Claude-generated biology discoveries and offers up to $100 million for scientist validation",
+      "headline": "Anthropic releases hundreds of Claude-generated biological conjectures and offers up to $100 million for scientists to test them",
       "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
       "source_name": "Ars Technica",
       "provenance_glyph": "\u25c6",
       "thread_slug": "ai-formal-math-and-scientific-discovery",
-      "secondary_thread_slug": "ai-agents-and-labor-sorting"
+      "secondary_thread_slug": "ai-security-evals-and-cyber-offense"
     },
     {
       "accession_id": "AI\u00b7024\u00b7S32",
@@ -2780,6 +2845,26 @@
       "secondary_thread_slug": ""
     },
     {
+      "accession_id": "AI\u00b7024\u00b7S22",
+      "kind": "stream",
+      "domain_code": "AI",
+      "domain_name": "AI & Computing",
+      "secondary_domains": [],
+      "region_lens": "global",
+      "primary_class": "AI",
+      "secondary_classes": [],
+      "themes": [
+        "ai-and-power",
+        "india-in-the-world"
+      ],
+      "headline": "Microsoft accelerates its post-quantum cryptography transition deadline to the end of 2027, citing AI-accelerated threats",
+      "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+      "source_name": "CyberScoop",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "ai-security-evals-and-cyber-offense",
+      "secondary_thread_slug": ""
+    },
+    {
       "accession_id": "AI\u00b7024\u00b7S10",
       "kind": "stream",
       "domain_code": "AI",
@@ -2801,27 +2886,6 @@
       "source_name": "Phys.org",
       "provenance_glyph": "\u25c6",
       "thread_slug": "ai-formal-math-and-scientific-discovery",
-      "secondary_thread_slug": ""
-    },
-    {
-      "accession_id": "EN\u00b7024\u00b7S164",
-      "kind": "stream",
-      "domain_code": "EN",
-      "domain_name": "Energy, Grid & Minerals",
-      "secondary_domains": [
-        "GP"
-      ],
-      "region_lens": "us-eu",
-      "primary_class": "EN",
-      "secondary_classes": [
-        "GP"
-      ],
-      "themes": [],
-      "headline": "European Union ban on all Russian LNG imports, including long-term contracts, takes effect January 1 amid low gas reserves and winter demand",
-      "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
-      "source_name": "gCaptain (Maritime & Chokepoints)",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "",
       "secondary_thread_slug": ""
     },
     {
