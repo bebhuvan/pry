@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:56:07Z",
+  "updated_at": "2026-12-20T06:07:36Z",
   "classes": {
     "EC": {
       "code": "EC",
@@ -495,9 +495,9 @@
       "status": "INFLECTING",
       "knot_count": 6,
       "corroborating_count": 1,
-      "stream_count": 14,
+      "stream_count": 13,
       "tripwire_alert": true,
-      "weight": 21
+      "weight": 20
     },
     {
       "slug": "tariff-rerouting-vs-real-relocation",
@@ -635,9 +635,9 @@
       "status": "OPEN",
       "knot_count": 1,
       "corroborating_count": 0,
-      "stream_count": 9,
+      "stream_count": 8,
       "tripwire_alert": false,
-      "weight": 10
+      "weight": 9
     },
     {
       "slug": "international-courts-treaties-and-state-conduct",
@@ -2620,29 +2620,6 @@
   ],
   "story_bridges": [
     {
-      "accession_id": "SC\u00b7024\u00b7S185",
-      "kind": "stream",
-      "domain_code": "SC",
-      "domain_name": "Science & Biology",
-      "secondary_domains": [
-        "EC"
-      ],
-      "region_lens": "global",
-      "primary_class": "SC",
-      "secondary_classes": [
-        "EC"
-      ],
-      "themes": [
-        "india-in-the-world"
-      ],
-      "headline": "LIGO-Virgo-KAGRA confirms 100 new gravitational wave signals, raising total detections to 490",
-      "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
-      "source_name": "Phys.org",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "rbi-impossible-trinity",
-      "secondary_thread_slug": ""
-    },
-    {
       "accession_id": "EC\u00b7024\u00b7S184",
       "kind": "stream",
       "domain_code": "EC",
@@ -2706,6 +2683,26 @@
       "secondary_thread_slug": ""
     },
     {
+      "accession_id": "SO\u00b7024\u00b7S158",
+      "kind": "stream",
+      "domain_code": "SO",
+      "domain_name": "Society & Demography",
+      "secondary_domains": [],
+      "region_lens": "india",
+      "primary_class": "SO",
+      "secondary_classes": [],
+      "themes": [
+        "india-in-the-world",
+        "ai-and-power"
+      ],
+      "headline": "India\u2019s draft guidelines for children on social media and gaming platforms: The lowdown",
+      "url": "https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/",
+      "source_name": "MediaNama (India Tech & Digital Policy)",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "",
+      "secondary_thread_slug": ""
+    },
+    {
       "accession_id": "GP\u00b7024\u00b7S102",
       "kind": "stream",
       "domain_code": "GP",
@@ -2725,29 +2722,6 @@
       ],
       "headline": "The US imposed Iran-related sanctions on two Indian companies and three of their officials",
       "url": "https://www.thehindu.com/news/national/two-indian-companies-their-three-officials-target-us-iran-related-sanctions/article71833921.ece",
-      "source_name": "The Hindu National",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "",
-      "secondary_thread_slug": ""
-    },
-    {
-      "accession_id": "GP\u00b7024\u00b7S178",
-      "kind": "stream",
-      "domain_code": "GP",
-      "domain_name": "Geopolitics & Statecraft",
-      "secondary_domains": [
-        "SO"
-      ],
-      "region_lens": "india",
-      "primary_class": "GP",
-      "secondary_classes": [
-        "SO"
-      ],
-      "themes": [
-        "india-in-the-world"
-      ],
-      "headline": "Indian Air Force set to accept LCA Tejas Mk1A jets with concessions as HAL holds 25 airframes ready",
-      "url": "https://www.thehindu.com/news/national/indian-air-force-set-to-accept-lca-tejas-mk1a-jets-with-concessions-hal-has-25-airframes-ready/article71832590.ece",
       "source_name": "The Hindu National",
       "provenance_glyph": "\u25c6",
       "thread_slug": "",
@@ -2775,6 +2749,51 @@
       "secondary_thread_slug": ""
     },
     {
+      "accession_id": "GP\u00b7024\u00b7S197",
+      "kind": "stream",
+      "domain_code": "GP",
+      "domain_name": "Geopolitics & Statecraft",
+      "secondary_domains": [],
+      "region_lens": "india",
+      "primary_class": "GP",
+      "secondary_classes": [],
+      "themes": [
+        "ai-and-power",
+        "india-in-the-world"
+      ],
+      "headline": "In September 2026, the US Department of Homeland Security (DHS) proposed a US$103,265 fee for H-1B visa petitions",
+      "url": "https://eastasiaforum.org/2026/12/19/india-could-turn-us-visa-restrictions-into-a-tech-advantage/",
+      "source_name": "East Asia Forum (ANU)",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "",
+      "secondary_thread_slug": ""
+    },
+    {
+      "accession_id": "GP\u00b7024\u00b7S91",
+      "kind": "stream",
+      "domain_code": "GP",
+      "domain_name": "Geopolitics & Statecraft",
+      "secondary_domains": [
+        "HI",
+        "AI"
+      ],
+      "region_lens": "global",
+      "primary_class": "GP",
+      "secondary_classes": [
+        "HI",
+        "AI"
+      ],
+      "themes": [
+        "ai-and-power"
+      ],
+      "headline": "FTC and DOJ mandate antitrust review and pre-merger notification for reverse acquihires involving talent and technology acquisitions",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source_name": "The Verge",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "",
+      "secondary_thread_slug": ""
+    },
+    {
       "accession_id": "HI\u00b7024\u00b7S124",
       "kind": "stream",
       "domain_code": "HI",
@@ -2796,30 +2815,6 @@
       "provenance_glyph": "\u25c6",
       "thread_slug": "",
       "secondary_thread_slug": ""
-    },
-    {
-      "accession_id": "AI\u00b7024\u00b7S181",
-      "kind": "stream",
-      "domain_code": "AI",
-      "domain_name": "AI & Computing",
-      "secondary_domains": [
-        "SC"
-      ],
-      "region_lens": "global",
-      "primary_class": "AI",
-      "secondary_classes": [
-        "SC"
-      ],
-      "themes": [
-        "ai-and-power",
-        "science-and-biotech"
-      ],
-      "headline": "Anthropic releases hundreds of Claude-generated biological conjectures and offers up to $100 million for scientists to test them",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source_name": "Ars Technica",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "ai-formal-math-and-scientific-discovery",
-      "secondary_thread_slug": "ai-security-evals-and-cyber-offense"
     },
     {
       "accession_id": "AI\u00b7024\u00b7S32",
@@ -2865,6 +2860,29 @@
       "secondary_thread_slug": ""
     },
     {
+      "accession_id": "AI\u00b7024\u00b7S190",
+      "kind": "stream",
+      "domain_code": "AI",
+      "domain_name": "AI & Computing",
+      "secondary_domains": [
+        "SC"
+      ],
+      "region_lens": "global",
+      "primary_class": "AI",
+      "secondary_classes": [
+        "SC"
+      ],
+      "themes": [
+        "ai-and-power"
+      ],
+      "headline": "Anthropic releases hundreds of AI-generated biology conjectures and offers up to $100 million for scientists to test them",
+      "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+      "source_name": "STAT (Biotech, Pharma & Medicine)",
+      "provenance_glyph": "\u25c6",
+      "thread_slug": "ai-formal-math-and-scientific-discovery",
+      "secondary_thread_slug": "ai-security-evals-and-cyber-offense"
+    },
+    {
       "accession_id": "AI\u00b7024\u00b7S10",
       "kind": "stream",
       "domain_code": "AI",
@@ -2889,50 +2907,24 @@
       "secondary_thread_slug": ""
     },
     {
-      "accession_id": "EC\u00b7023\u00b7S154",
+      "accession_id": "EN\u00b7024\u00b7S164",
       "kind": "stream",
-      "domain_code": "EC",
-      "domain_name": "Macro & Markets",
-      "secondary_domains": [
-        "HI",
-        "SO"
-      ],
-      "region_lens": "india",
-      "primary_class": "EC",
-      "secondary_classes": [
-        "HI",
-        "SO"
-      ],
-      "themes": [
-        "chokepoints",
-        "india-in-the-world"
-      ],
-      "headline": "India secures a USD 250 billion FDI commitment from Canada over 15 years under a new trade deal",
-      "url": "https://theprint.in/economy/india-secures-usd-250-bn-fdi-commitment-from-canada-under-trade-deal-goyal/3130585/",
-      "source_name": "ThePrint Economy",
-      "provenance_glyph": "\u25c6",
-      "thread_slug": "",
-      "secondary_thread_slug": ""
-    },
-    {
-      "accession_id": "EC\u00b7024\u00b7S38",
-      "kind": "stream",
-      "domain_code": "EC",
-      "domain_name": "Macro & Markets",
+      "domain_code": "EN",
+      "domain_name": "Energy, Grid & Minerals",
       "secondary_domains": [
         "GP"
       ],
-      "region_lens": "global",
-      "primary_class": "EC",
+      "region_lens": "us-eu",
+      "primary_class": "EN",
       "secondary_classes": [
         "GP"
       ],
       "themes": [],
-      "headline": "Iran's economy contracted more than 10% in the six months to September",
-      "url": "https://www.semafor.com/article/12/18/2026/irans-economy-shrinks-sharply-as-war-impact-hits",
-      "source_name": "Semafor",
+      "headline": "European Union ban on all Russian LNG imports takes effect January 1, cutting off its second-largest supplier",
+      "url": "https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/",
+      "source_name": "gCaptain (Maritime & Chokepoints)",
       "provenance_glyph": "\u25c6",
-      "thread_slug": "energy-sanctions-and-import-bills",
+      "thread_slug": "",
       "secondary_thread_slug": ""
     }
   ],
